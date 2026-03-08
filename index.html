@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASVAB Drill Deck</title>
+  <meta name="description" content="ASVAB practice app with section drills, scoring, and progress history.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;600&family=Teko:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-shape" aria-hidden="true"></div>
+  <main class="app-shell">
+    <header class="top">
+      <div>
+        <p class="kicker">ASVAB PRACTICE</p>
+        <h1>Drill Deck</h1>
+      </div>
+      <div class="stats" id="statsBar">
+        <p><span id="attemptCount">0</span> attempts</p>
+        <p><span id="avgScore">0%</span> avg score</p>
+      </div>
+      <div class="user-bar hidden" id="userBar">
+        <p>Signed in: <strong id="currentUser"></strong></p>
+        <button class="btn" id="logoutBtn" type="button">Logout</button>
+      </div>
+    </header>
+
+    <section class="card" id="authCard">
+      <h2>Account Access</h2>
+      <p>Create an account or log in to save your ASVAB drill history.</p>
+      <div class="auth-grid">
+        <label>
+          Username
+          <input id="authUsername" type="text" autocomplete="username" minlength="3" required>
+        </label>
+        <label>
+          Password
+          <input id="authPassword" type="password" autocomplete="current-password" minlength="6" required>
+        </label>
+      </div>
+      <div class="auth-actions">
+        <button class="btn primary" id="registerBtn" type="button">Create Account</button>
+        <button class="btn" id="loginBtn" type="button">Login</button>
+      </div>
+      <p class="feedback" id="authMessage"></p>
+    </section>
+
+    <div id="appContent" class="hidden">
+      <section class="card setup" id="setupCard">
+        <h2>Pick a section</h2>
+        <p>Each drill is 8 timed questions with answer explanations.</p>
+        <div class="sections" id="sectionButtons"></div>
+        <button class="btn primary" id="startBtn" disabled>Start Drill</button>
+      </section>
+
+      <section class="card quiz hidden" id="quizCard">
+        <div class="quiz-top">
+          <p id="sectionLabel">Section</p>
+          <p><span id="questionCounter">1 / 8</span> - <span id="timer">00:00</span></p>
+        </div>
+        <h2 id="questionText">Question goes here</h2>
+        <div class="choices" id="choices"></div>
+        <p class="feedback" id="feedback"></p>
+        <button class="btn" id="nextBtn" disabled>Next</button>
+      </section>
+
+      <section class="card result hidden" id="resultCard">
+        <h2>Drill Complete</h2>
+        <p id="scoreLine">You scored 0/8.</p>
+        <p id="timeLine">Time: 00:00</p>
+        <p id="gradeLine">Rating: Building fundamentals</p>
+        <div class="result-actions">
+          <button class="btn primary" id="retryBtn">Run Again</button>
+          <button class="btn" id="homeBtn">Back to Sections</button>
+        </div>
+      </section>
+
+      <section class="card history" id="historyCard">
+        <h2>Recent attempts</h2>
+        <ul id="historyList"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

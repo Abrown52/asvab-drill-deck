@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: asvab-drill-deck
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 iosapp.py
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8

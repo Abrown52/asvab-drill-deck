@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "username": "debug_user_01",
+      "password_salt": "e4de10d6b7824869413896009d938417",
+      "password_hash": "54f03030f4bd2edf46eefe2c4b118eb198c3d3fe3141ef3c682454f7f0c0a74b",
+      "created_at": "2026-03-07T23:01:24.332338+00:00",
+      "history": []
+    },
+    {
+      "username": "test_test",
+      "password_salt": "df455ccc53816b6ff6e6f1bf6418f27c",
+      "password_hash": "342a46a8456476ca12f8514724c12bbbd10c979550ba6bc2836ea705aca63f3e",
+      "created_at": "2026-03-07T23:05:33.546155+00:00",
+      "history": [
+        {
+          "section": "Paragraph Comprehension",
+          "score": 2,
+          "percent": 25,
+          "time": "00:29",
+          "when": "2026-03-07T23:20:28.088Z"
+        },
+        {
+          "section": "Word Knowledge",
+          "score": 6,
+          "percent": 75,
+          "time": "00:56",
+          "when": "2026-03-07T23:19:50.121Z"
+        }
+      ]
+    }
+  ]
+}

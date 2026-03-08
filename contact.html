@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corinth RV Center | Contact</title>
+  <meta name="description" content="Contact Corinth RV Center for inventory, financing, and service questions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <div class="bg-grid"></div>
+  <header class="topbar">
+    <p>1511 HWY 72 W, Corinth, MS 38834</p>
+    <p><a href="tel:+16622849996">662.284.9996</a></p>
+  </header>
+
+  <nav class="nav">
+    <a class="brand" href="index.html"><span class="brand-mark">CRV</span><span>Corinth RV Center</span></a>
+    <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">Menu</button>
+    <ul id="menu" class="menu">
+      <li><a href="index.html" data-nav="home">Home</a></li>
+      <li><a href="inventory.html" data-nav="inventory">Inventory</a></li>
+      <li><a href="service.html" data-nav="service">Service</a></li>
+      <li><a href="financing.html" data-nav="financing">Financing</a></li>
+      <li><a href="contact.html" data-nav="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Contact</p>
+      <h1>Talk With The Corinth RV Team</h1>
+      <p>Send one message for sales, financing, trade-in, or service and we’ll route it to the right department.</p>
+    </section>
+
+    <section class="section contact">
+      <div>
+        <h2>Visit Or Call</h2>
+        <p>1511 HWY 72 W, Corinth, MS 38834</p>
+        <p>Phone: <a href="tel:+16622849996">662.284.9996</a></p>
+        <p>Email: <a href="mailto:info@corinthrv.com">info@corinthrv.com</a></p>
+      </div>
+
+      <form class="contact-form" data-contact-form>
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@email.com" required>
+        </label>
+        <label>
+          Interest
+          <select name="interest">
+            <option value="Inventory">Inventory</option>
+            <option value="Financing">Financing</option>
+            <option value="Service">Service</option>
+            <option value="Trade-In">Trade-In</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea rows="5" name="message" placeholder="Tell us what RV or service you need" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+        <p class="form-note">Submitting opens your email app with a prefilled message to info@corinthrv.com.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Website concept for Corinth RV Center</p>
+    <p><a href="https://www.corinthrv.com" target="_blank" rel="noreferrer">Current Website</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
